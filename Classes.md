@@ -10,7 +10,7 @@ _dbname_ Nom de la table de la base de données
 _dbuser_ Utilisateur SQL  
 _dbpass_ Mot de passe de l'utilisateur SQL  
 
-### Database::_destruct()
+### Database::__destruct()
 Vide les données (destructeur).
 
 ### **bool** Database::query(_$query_, _$values = null_)
