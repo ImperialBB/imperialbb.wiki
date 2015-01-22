@@ -13,7 +13,7 @@ Le constructeur initialise une connexion PDO avec les informations nécessaires:
 ### Database::__destruct()
 Vide les données (destructeur).
 
-### **bool** Database::query(_$query_, _$values = null_)
+### **PDOStatement** Database::query(_$query_, _$values = null_)
 Prépare et exécute une query en attachant les paramètres _$values_. 
 * **_$query_** String représentant la query SQL.  
 * **_$values_** Array de string contenant les valeurs à attacher de type _array(":marqueur" => "valeur")_. Laisser **null** si aucune valeur n'est à attacher.    
