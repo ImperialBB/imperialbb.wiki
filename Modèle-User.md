@@ -5,6 +5,13 @@
 Constructeur d'un modèle d'un utilisateur.  
 Il faut ensuite utiliser les méthodes get/set pour assigner les autres champs. 
 
+## **static** _User_ User::findUser(_$id_username)
+* **_$id_username_** Identificateur ou nom d'utilisateur à trouver (chaîne de caractère ou nombre acceptés).
+* **_return_** Retourne un objet User si succès, sinon retourne null.
+
+### Note
+_Cette fonction est **statique**_
+
 ## _int_ User::getId()
 * **_return_** Entier représentant l'id utlisateur.
 
