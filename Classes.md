@@ -30,6 +30,9 @@ Exemple: [NOM_COLONNE_SQL] => "valeur"
 ### **array(array)** Database::fetchAll()
 **_return_** Retourne **null** si une erreur est survenue (voir _getError()_), sinon retourne tous les résultats sous forme d'un array d'arrays. 
 
+### **void** Database::freeData()
+Vide les résultats.
+
 ### **int** Database::rowCount()
 **_return_** Retourne le nombre de rangées affectées par la requête _query()_, sinon -1 s'il y a un erreur (voir _getError()_)
 
