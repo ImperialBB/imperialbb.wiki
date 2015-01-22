@@ -17,7 +17,7 @@ Vide les données (destructeur).
 Prépare et exécute une query en attachant les paramètres _$values_. 
 **_$query_** String représentant la query SQL.  
 **_$values_** Array de string contenant les valeurs à attacher de type _array(":marqueur" => "valeur")_. Laisser **null** si aucune valeur n'est à attacher.    
-**_return_** Retourne **true** si l'opération réussi, **false** si ça échoue (voir _getError()_).  
+**_return_** Retourne **PDOStatement** si l'opération réussi, **null** si ça échoue (voir _getError()_).  
 
 ### **array** Database::fetch()
 **_return_** Retourne **null** si une erreur est survenue (voir _getError()_), sinon retourne le prochain résultat (row) sous forme de array associatif.   
