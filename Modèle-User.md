@@ -192,4 +192,9 @@ Met à jour le mot de passe dans la base de données.
 Appelée par _update()_. Ne doit pas être accessible publiquement. Insère l'utilisateur dans la base de données.
   
 * **_return_** Retourne true si succès, false autrement.
- 
+
+## static _bool_ User::check(_$username_, _$password_)
+Vérifie si les identifiants sont valides.  
+* **$username** Nom d'utilisateur
+* **$password** Mot de passe non-crypté
+* **_return__** True si succès, false autrement. Si une erreur survient, retourne un message d'erreur (string). 
