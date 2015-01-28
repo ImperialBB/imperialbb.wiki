@@ -197,4 +197,15 @@ Appelée par _update()_. Ne doit pas être accessible publiquement. Insère l'ut
 Vérifie si les identifiants sont valides.  
 * **$username** Nom d'utilisateur
 * **$password** Mot de passe non-crypté
-* **_return__** True si succès, false autrement. Si une erreur survient, retourne un message d'erreur (string). 
+* **_return__** True si succès, false autrement. Si une erreur survient, retourne un message d'erreur (string).
+
+## static _int_ User::activate(_$user_id_, _$key_) 
+Active l'utilisateur avec le id donné.
+* **$user_id** Id de l'utilisateur. Doit être un int. 
+* **$key** Clef d'activation (string)
+* **returns** 
+* * 0 ; L'utilisateur est activé
+* * 1 ; L'utilisateur est déjà activé
+* * 3 ; Mauvaise clef d'activation
+* * 4 ; Paramètres erronés
+* * Message d'erreur lorsqu'il y a une erreur
