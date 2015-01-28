@@ -36,5 +36,9 @@ Vide les résultats.
 ### **int** Database::rowCount()
 * **_return_** Retourne le nombre de rangées affectées par la requête _query()_, sinon -1 s'il y a un erreur (voir _getError()_)
 
+### **int** Database::lastInsertId()
+* **_return_** Retourne le id de la dernière ligne insérée.   
+Elle peut retourner -1 s'il n'y a pas de connexion à la base de données.
+
 ### **string** Database::getError()
 * **_return_** Retourne un message indiquant la dernière erreur survenue. 
