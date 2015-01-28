@@ -204,8 +204,8 @@ Active l'utilisateur avec le id donné.
 * **$user_id** Id de l'utilisateur. Doit être un int. 
 * **$key** Clef d'activation (string)
 * **returns** 
-..* 0 ; L'utilisateur est activé
-..* 1 ; L'utilisateur est déjà activé
-..* 3 ; Mauvaise clef d'activation
-..* 4 ; Paramètres erronés
-..* Message d'erreur lorsqu'il y a une erreur
+  * 0 ; L'utilisateur est activé
+  * 1 ; L'utilisateur est déjà activé
+  * 3 ; Mauvaise clef d'activation
+  * 4 ; Paramètres erronés
+  * Message d'erreur lorsqu'il y a une erreur
