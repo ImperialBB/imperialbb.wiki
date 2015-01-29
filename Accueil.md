@@ -1,6 +1,6 @@
 # Documentation 
 :white_check_mark: Documentation excellente  
-:large_blue_circle: Documentation existante, besoin de mise-à-jour 
+:large_blue_circle: Documentation existante, besoin de mise-à-jour  
 :red_circle: Aucune documentation  
 ### Modèles
 Disponibles dans _./models/_
