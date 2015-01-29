@@ -1,6 +1,15 @@
 Fichier _/includes/config.php_
 
-Veuillez remplacer les valeurs nécessaires (username, password, dbname etc)
+### Voici les user lvl pour les utilisateurs : 
+```
+5 : Admin
+4 : Mod
+3 : utilisateur normal
+2-: utilisateur non enregistré
+```
+
+
+###Veuillez remplacer les valeurs nécessaires (username, password, dbname etc)
 ```
 27 janvier 2015
 Voici les informations pour la BD sur le serveur : 
