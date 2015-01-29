@@ -2,6 +2,10 @@
 :white_check_mark: Documentation excellente  
 :large_blue_circle: Documentation existante, besoin de mise-à-jour  
 :red_circle: Aucune documentation  
+
+### Tutoriaux/Ressources
+* :white_check_mark: [Créer une requête SQL correctement](https://github.com/CegepSTH/imperialbb/wiki/Créer-une-requête-SQL-correctement)
+* :white_check_mark: [Fichier de configuration](https://github.com/CegepSTH/imperialbb/wiki/includes-config.php---Config-par-défaut)  
 ### Modèles
 Disponibles dans _./models/_
 * :white_check_mark: [**class** User](https://github.com/CegepSTH/imperialbb/wiki/Modèle-User) 
