@@ -1,13 +1,13 @@
 Fichier _/includes/config.php_
 
-### Voici les user lvl pour les utilisateurs : 
+### Voici les niveaux pour les utilisateurs (user_level): 
 ```
-5 : Admin
-4 : Mod
+5 : administrateur
+4 : modérateur
 3 : utilisateur normal
-2-: utilisateur non enregistré
+2 : utilisateur non-activé
+1 : invité
 ```
-
 
 ###Veuillez remplacer les valeurs nécessaires (username, password, dbname etc)
 ```
