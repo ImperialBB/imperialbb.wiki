@@ -213,3 +213,8 @@ Active l'utilisateur avec le id donné.
   * 3 ; Mauvaise clef d'activation
   * 4 ; Paramètres erronés
   * Message d'erreur lorsqu'il y a une erreur
+
+## static _string_ User::delete(_$id_username_)
+Supprime l'utilisateur spécifié. Introduit avec le commit ```1ce7949```. 
+* **$id_username** Id (int) ou username (string) de l'utilisateur à supprimer. 
+* **returns** True (boolean) si succès. Sinon message d'erreur.
