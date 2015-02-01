@@ -15,4 +15,5 @@ Disponibles dans _./models/_
 Disponibles dans _./classes/_
 * :white_check_mark: [**class** Database](https://github.com/CegepSTH/imperialbb/wiki/Classe-Database) 
 * :white_check_mark: [**class** Theme](https://github.com/CegepSTH/imperialbb/wiki/Classe-Theme)
+* :white_check_mark: [**class** CSRF](https://github.com/CegepSTH/imperialbb/wiki/Classe-CSRF)
 * :red_circle: [password](https://github.com/CegepSTH/imperialbb/wiki/password) 
