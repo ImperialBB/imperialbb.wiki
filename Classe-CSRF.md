@@ -1,5 +1,6 @@
 # CSRF
-./models/csrf.php  
+./classes/csrf.php
+
 Usage rapide: Utiliser CSRF::getHTML() pour générer le HTML pour le jeton et le placer dans le formulaire et utiliser CSRF::validate(), qui ne retourne pas si le jeton est incorrect, au début du traitement du POST pour valider.
 
 ## TOKEN_SESSION_KEY
