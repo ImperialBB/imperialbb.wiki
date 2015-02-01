@@ -14,4 +14,5 @@ Disponibles dans _./models/_
 ### Classes utilitaires
 Disponibles dans _./classes/_
 * :white_check_mark: [**class** Database](https://github.com/CegepSTH/imperialbb/wiki/Classe-Database) 
+* :white_check_mark: [**class** Theme](https://github.com/CegepSTH/imperialbb/wiki/Classe-Theme)
 * :red_circle: [password](https://github.com/CegepSTH/imperialbb/wiki/password) 
