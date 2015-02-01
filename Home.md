@@ -1,1 +1,1 @@
-Welcome to the imperialbb wiki!
+[Accueil ici (cliquez)](https://github.com/CegepSTH/imperialbb/wiki/Accueil)
