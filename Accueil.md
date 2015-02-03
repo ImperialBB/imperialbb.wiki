@@ -16,7 +16,7 @@ Disponibles dans _./classes/_
 * :white_check_mark: [**class** Database](https://github.com/CegepSTH/imperialbb/wiki/Classe-Database) 
 * :white_check_mark: [**class** Theme](https://github.com/CegepSTH/imperialbb/wiki/Classe-Theme)
 * :white_check_mark: [**class** CSRF](https://github.com/CegepSTH/imperialbb/wiki/Classe-CSRF)
-* :red_circle: [**Groupement** password](https://github.com/CegepSTH/imperialbb/wiki/Groupement-password) 
+* :large_blue_circle: [**Groupement** password](https://github.com/CegepSTH/imperialbb/wiki/Groupement-password) 
 
 ### APIs 
 Disponibles dans _./apis/_ .  
