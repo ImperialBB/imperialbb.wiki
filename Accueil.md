@@ -17,3 +17,9 @@ Disponibles dans _./classes/_
 * :white_check_mark: [**class** Theme](https://github.com/CegepSTH/imperialbb/wiki/Classe-Theme)
 * :white_check_mark: [**class** CSRF](https://github.com/CegepSTH/imperialbb/wiki/Classe-CSRF)
 * :red_circle: [password](https://github.com/CegepSTH/imperialbb/wiki/password) 
+
+### APIs 
+Disponibles dans _./apis/_ .  
+Notez qu'aucune API n'est implémentée pour le moment.  
+À tout moment ces fichiers pourraient être relocalisés, supprimés ou dépréciés.  
+* :large_blue_circle: [**class** ImperialService](https://github.com/CegepSTH/imperialbb/wiki/Classe-ImperialService) 
