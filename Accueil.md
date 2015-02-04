@@ -1,6 +1,7 @@
 # Documentation 
 :white_check_mark: Documentation excellente  
 :large_blue_circle: Documentation existante, besoin de mise-à-jour  
+:large_orange_diamond: Déprécié.
 :red_circle: Aucune documentation  
 
 ### Tutoriaux/Ressources
@@ -14,7 +15,8 @@ Disponibles dans _./models/_
 ### Classes utilitaires
 Disponibles dans _./classes/_
 * :white_check_mark: [**class** Database](https://github.com/CegepSTH/imperialbb/wiki/Classe-Database) 
-* :white_check_mark: [**class** Theme](https://github.com/CegepSTH/imperialbb/wiki/Classe-Theme)
+* :white_check_mark: [**class** Template](https://github.com/CegepSTH/imperialbb/wiki/Classe-Template)
+* :large_orange_diamond: [**class** Theme](https://github.com/CegepSTH/imperialbb/wiki/Classe-Theme)
 * :white_check_mark: [**class** CSRF](https://github.com/CegepSTH/imperialbb/wiki/Classe-CSRF)
 * :large_blue_circle: [**Groupement** password](https://github.com/CegepSTH/imperialbb/wiki/Groupement-password) 
 
