@@ -1,7 +1,7 @@
 # Documentation 
 :white_check_mark: Documentation excellente  
 :large_blue_circle: Documentation existante, besoin de mise-à-jour  
-:large_orange_diamond: Déprécié.
+:large_orange_diamond: Déprécié.  
 :red_circle: Aucune documentation  
 
 ### Tutoriaux/Ressources
