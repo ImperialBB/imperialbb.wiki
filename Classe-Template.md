@@ -2,10 +2,9 @@
 _./classes/template.php_  
 Cette classe est utilisée pour analyser et faire un rendu d'un template.  
 
-## public __construct(_$str_file_, _&$lang_)
+## public __construct(_$str_file_)
 Constructeur de la classe.  
 * **$str_file** Fichier à chemin relatif du template (ex. ```index.tpl```) 
-* **&$lang** Référence sur la variable langue.
 
 ## public setVar(_$str_name_, _$value_)
 Assigne une valeur à une variable dans le template. 
@@ -28,6 +27,11 @@ Itère parmi le tableau associatif ```$tags``` sous forme ```$tagName => $conten
 ## public string render()
 Effectue le rendu du template courant. 
 * **returns** ```string``` représentant le rendu du template.
+
+## public static addNamespace(_$str_name_, array _&$values_)
+Ajoute ou remplace un namespace identifié ```$str_name``` avec les valeurs ```$values``` représentant un tableau associatif ```$key => $value``` pris en référence.
+* **$str_name** Identifiant du namespace (Ex. "namespace" correspond a ```{namespace.variable}```). 
+* **&$values** Tableau associatif sous forme ```$key => $value```. Le tableau n'est pas copié, mais pris en référence. Aucune valeur ne changera. 
 
 ## public static setBasePath(_$str_basePath)
 Défini le chemin de base du template et l'assigne à une variable statique partagée par les instances de ```Template``` en cours. 
