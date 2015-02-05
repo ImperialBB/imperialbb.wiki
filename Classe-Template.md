@@ -24,6 +24,14 @@ Assigne un contenu à un tag. Fonctionne un peu comme un include.
 Itère parmi le tableau associatif ```$tags``` sous forme ```$tagName => $content``` et appel ```addToTag```.
 * **$tags** Tableau associatif de tags sous la forme ```$tagName => $content``` où ```$content``` peut être soit le contenu en ```string``` ou un objet ```Template```. 
 
+## public addToBlock(_$str_name_, array _$values_) 
+Ajoute un bloc au template. Si le bloc est déjà assigné, cela **ajoutera** l'équivalent du bloc au même bloc.
+* **$str_name** Nom du bloc. Favorisé en minuscule. 
+* **$values** Variables à assigner dans le bloc sous forme de tableau associatif ```$varName => $value```
+
+### Note
+Le bloc est analysé et les valeurs sont remplacées au moment de l'appel de cette fonction. 
+
 ## public string render()
 Effectue le rendu du template courant. 
 * **returns** ```string``` représentant le rendu du template.
