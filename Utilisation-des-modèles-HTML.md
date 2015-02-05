@@ -1,0 +1,41 @@
+# Utilisation des modèles HTML
+L'engin template a grandement changé. 
+* ```class Theme``` est déprécié
+* ```class Template``` et ```class Block``` sont introduites.
+
+Ce document vise à apprendre comment bien séparer le code PHP et le script HTML. 
+
+## Nomenclature
+Voici quelques termes que vous devrez maîtriser:
+* **template** : Correspond à un modèle HTML. Ces modèles ne contiennent aucun code PHP et aucune valeur, seulement des variables et des blocs.
+* **variable** : Une variable sera textuellement remplacée par sa valeur.
+* **block** : Un bloc est une partie de code qui peut être répétée plusieurs fois. Généralement utilisée pour afficher plusieurs rangées de données.
+* **namespace** : Un "espace de nom". Ce concept est plus complexe, mais permet de lier un type de variable appartenant à un espace de nom. Ces variables sont liées et identifiées dans le templates. 
+* **tag** : Un tag est un endroit où une autre vue est inclue. Elle fonctionne un peu comme le ```include``` de PHP ou comme le ```@RenderPartial()```  de C# Razor. 
+
+## Étape #1: Configuration
+La première étape consiste à configurer l'engin template. Pour y arriver, il y a des fonctions statiques. 
+
+### Configurer le chemin par défaut
+Le chemin par défaut ```basePath``` correspond au chemin du dossier du template.  
+Pour configurer le chemin par défaut pour chercher les fichiers template, suffit d'utiliser ```Template::setBasePath($basePath)```, qui est un méthode statique qui devrait être appelée avant toute instanciation d'objet, sinon l'engin ne cherchera pas dans le bon dossier. 
+
+### Assigner les variables namespaces 
+Les namespaces sont statiques. C'est-à-dire qu'ils peuvent être assignés à tout moment, même s'il est préférable de les assigner au début. Vous devez vous rappeler, c'est qu'un namespace doit être utilisé seulement pour un ensemble de variable partageant un domaine particulier, comme par exemple, les variables de langue utilisent le namespace ```L``` et les variables de configuration utilisent ```C```. Vous pouvez assigner un ensemble de variable comme ceci:
+```
+Template::addNamespace("L", array("EMAIL_ADDRESS" => "Adresse email"));
+```
+Il est important de se souvenir que addNamespace écrira par dessus le namespace du même nom. 
+
+## Déclarer et utiliser une variable
+Il est possible de déclarer une ou plusieur variable. Concrètement, l'engin template utilise un tableau associatif sous la forme ```array ( $varName => $value )```. Le nom d'une variable devrait toujours en majuscule dans le fichier HTML modèle, et séparer les mots par des underscores (```_```). 
+
+### Déclaration
+```
+$template = new Template("fichier.tpl");
+$template->setVars(array("MY_VAR" => "myStringValue"));
+```
+### Utilisation
+```
+<span style="color: red;">{MY_VAR}</span>
+```
