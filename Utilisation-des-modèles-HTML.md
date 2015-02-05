@@ -77,3 +77,22 @@ Pour utiliser un bloc dans le modèle HTML, il suffit de le déclarer avec ```<!
 ``` 
 Ainsi, chaque fois que ```addToBlock``` est appelé, ce bloc sera répété avec les bonnes valeurs substituées.
  
+## Déclarer et utiliser des tags (inclure une vue/modèle)
+Un tag est un inclusion. Les tags permettent d'inclure un autre fichier modèle dans un modèle. Très utile si vous voulez inclure un menu, un haut de page ou un bas de page, par exemple, ou pour mieux diviser un fichier trop large. 
+
+### Déclaration
+Dans votre code PHP, vous devriez appeler la méthode ```addToTag``` ou ```addToTags```. La première ajoute 1 tag. L'autre ajoute plusieurs tags. Voir la documentation de ```Template```.   
+```
+$template = new Template("index.php");
+$template_footer = new Template("page_footer.tpl"); // Template du footer
+$template->addToTag("page_footer", $template_footer);
+``` 
+Il faut en effet passer un objet ```Template``` valide ou une chaîne de caractère valide provenant de ```Template->render()```. 
+
+### Utilisation
+Dans un fichier modèle HTML, vous pouvez inclure un tag grâce à ```<!-- TAG tag_name -->```. Remplacez ```tag_name``` par le nom choisi dans PHP.  
+```
+<!-- TAG page_footer --> 
+```
+### Note
+Un tag peut être déclarer plusieurs fois dans le modèle HTML sans problème, et le même code exact sera afficher à cet autre endroit.
