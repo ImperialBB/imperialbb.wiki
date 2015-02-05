@@ -92,6 +92,7 @@ Il faut en effet passer un objet ```Template``` valide ou une chaîne de caract�
 ### Utilisation
 Dans un fichier modèle HTML, vous pouvez inclure un tag grâce à ```<!-- TAG tag_name -->```. Remplacez ```tag_name``` par le nom choisi dans PHP.  
 ```
+<div class="content">...</div>
 <!-- TAG page_footer --> 
 ```
 ### Note
