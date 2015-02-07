@@ -16,6 +16,12 @@ Initie l'objet. Appelé par constructeur.
 * _Cette fonction est **statique**_
 * Depuis le commit _c4aacd3_ , le dernier user est sauvegardé en mémoire. Si le même user est requis immédiatement après, il sera immédiatement sans requête SQL.
 
+## **static** _array[id=>username]_ User::findUsersIds(_$n_count_, _$n_start = 0_)
+Cette fonction récupère les utilisateurs sous forme d'un tableau associatif ```$id => $username```. 
+* **$n_count** Nombre d'utilisateurs à retourner. Doit être entier numérique.
+* **$n_start** Début de la liste. Doit être entier numérique.
+* **returns** Retourne un tableau associatif sous forme ```$id => $username``` si succès. Sinon un tableau vide.
+
 ## _int_ User::getId()
 * **_return_** Entier représentant l'id utlisateur.
 
