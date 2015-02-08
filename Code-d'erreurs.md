@@ -7,3 +7,12 @@ Erreur lorsque l'utilisateur n'est pas trouvé ```User::findUser($id_or_username
   
 * **ERR_CODE_USER_CANT_UPDATE**  
 Erreur lorsque l'utilisateur ne peut être mis-à-jour dans la base de données.
+  
+* **ERR_CODE_USER_CANT_DELETE**  
+Erreur lorsqu'un utilisateur ne peut être supprimé.
+  
+* **ERR_CODE_USER_UPDATE_SUCCESS**  
+Code lorsque la mise-à-jour d'un utilisateur a été réussie. 
+  
+* **ERR_CODE_USER_DELETE_SUCCESS**  
+Code lorsque la suppression d'un utilisateur a été réussie.
