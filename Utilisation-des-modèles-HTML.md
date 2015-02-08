@@ -76,7 +76,7 @@ Pour utiliser un bloc dans le modèle HTML, il suffit de le déclarer avec ```<!
  <!-- END BLOCK member -->
 </table>
 ``` 
-Ainsi, chaque fois que ```addToBlock``` est appelé, ce bloc sera répété avec les bonnes valeurs substituées.
+Ainsi, chaque fois que ```addToBlock``` est appelé, ce bloc sera répété avec les bonnes valeurs substituées. **Les noms de blocs doivent être unique afin d'éviter des conflits.**
  
 ## Déclarer et utiliser des tags (inclure une vue/modèle)
 Un tag est un inclusion. Les tags permettent d'inclure un autre fichier modèle dans un modèle. Très utile si vous voulez inclure un menu, un haut de page ou un bas de page, par exemple, ou pour mieux diviser un fichier trop large. 
