@@ -36,6 +36,9 @@ Le bloc est analysé et les valeurs sont remplacées au moment de l'appel de cet
 Effectue le rendu du template courant. 
 * **returns** ```string``` représentant le rendu du template.
 
+### Note
+Lorsque ```render()``` est appelé, le résultat est conservé en mémoire interne pour la prochaine fois que cette fonction est appelée. La mémoire interne est vidée, il n'est donc plus possible de rajouter des variables une fois que ```render()``` a été procédé.
+
 ## public static addNamespace(_$str_name_, array _&$values_)
 Ajoute ou remplace un namespace identifié ```$str_name``` avec les valeurs ```$values``` représentant un tableau associatif ```$key => $value``` pris en référence.
 * **$str_name** Identifiant du namespace (Ex. "namespace" correspond a ```{namespace.variable}```). 
