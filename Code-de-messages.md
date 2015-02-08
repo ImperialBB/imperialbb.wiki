@@ -16,3 +16,6 @@ Code lorsque la mise-à-jour d'un utilisateur a été réussie.
   
 * **ERR_CODE_USER_DELETE_SUCCESS**  
 Code lorsque la suppression d'un utilisateur a été réussie.
+  
+* **ERR_CODE_USER_PASS_MISMATCH**  
+Code lorsque les deux champs du nouveau mot de passe ne concordent pas. 
