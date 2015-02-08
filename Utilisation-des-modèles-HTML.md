@@ -12,6 +12,7 @@ Voici quelques termes que vous devrez maîtriser:
 * **block** : Un bloc est une partie de code qui peut être répétée plusieurs fois. Généralement utilisée pour afficher plusieurs rangées de données.
 * **namespace** : Un "espace de nom". Ce concept est plus complexe, mais permet de lier un type de variable appartenant à un espace de nom. Ces variables sont liées et identifiées dans le templates. 
 * **tag** : Un tag est un endroit où une autre vue est inclue. Elle fonctionne un peu comme le ```include``` de PHP ou comme le ```@RenderPartial()```  de C# Razor. 
+* **commentaire** : Commentaire qui ne sera pas rendu en HTML (équivalent du ```@* *@``` de C# Razor).
 
 ## Étape #1: Configuration
 La première étape consiste à configurer l'engin template. Pour y arriver, il y a des fonctions statiques. 
@@ -97,3 +98,6 @@ Dans un fichier modèle HTML, vous pouvez inclure un tag grâce à ```<!-- TAG t
 ```
 ### Note
 Un tag peut être déclarer plusieurs fois dans le modèle HTML sans problème, et le même code exact sera afficher à cet autre endroit.
+
+## Utilisation d'un commentaire
+Vous pouvez utiliser des commentaires dans les templates. Les commentaires classiques HTML demeureront. Toutefois, les commentaires dénoté sous la forme ```<!-// mon commentaire -->``` seront retiré avant le rendu HTML. 
