@@ -40,3 +40,6 @@ Code lorsque le usergroup a été supprimé avec succès.
   
 * **ERR_CODE_USERGROUP_CANT_DELETE**  
 Code lorsque le usergroup n'a pas réussi à être supprimé.
+  
+* **ERR_CODE_USERGROUP_NAME_MUSTNT_BE_EMPTY**  
+Code lorsque le usergroup en création n'a pas un nom valide.
