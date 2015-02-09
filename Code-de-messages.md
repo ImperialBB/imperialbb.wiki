@@ -19,3 +19,12 @@ Code lorsque la suppression d'un utilisateur a été réussie.
   
 * **ERR_CODE_USER_PASS_MISMATCH**  
 Code lorsque les deux champs du nouveau mot de passe ne concordent pas. 
+  
+* **ERR_CODE_USERGROUP_NOT_FOUND**  
+Code lorsque le usergroup envoyé n'est pas trouvé.
+  
+* **ERR_CODE_USERGROUP_UPDATE_SUCCESS**  
+Code lorsque le usergroup a été mise à jour avec succès. 
+  
+* **ERR_CODE_USERGROUP_CANT_UPDATE**  
+Code lorsque le usergroup n'a pas réussi à être mis à jour.
