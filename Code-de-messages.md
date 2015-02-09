@@ -34,3 +34,9 @@ Code lorsque le usergroup a été créé avec succès.
   
 * **ERR_CODE_USERGROUP_CANT_CREATE**  
 Code lorsque le usergroup n'a pas pu être créé.
+  
+* **ERR_CODE_USERGROUP_DELETE_SUCCESS**  
+Code lorsque le usergroup a été supprimé avec succès.
+  
+* **ERR_CODE_USERGROUP_CANT_DELETE**  
+Code lorsque le usergroup n'a pas réussi à être supprimé.
