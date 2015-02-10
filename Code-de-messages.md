@@ -43,3 +43,9 @@ Code lorsque le usergroup n'a pas réussi à être supprimé.
   
 * **ERR_CODE_USERGROUP_NAME_MUSTNT_BE_EMPTY**  
 Code lorsque le usergroup en création n'a pas un nom valide.
+  
+* **ERR_CODE_UG_PERMISSIONS_UPDATE_SUCCESS**  
+Code lorsque la mise à jour des permissions d'un groupe ont réussies.
+  
+* **ERR_CODE_UG_PERMISSIONS_CANT_UPDATE**  
+Code lorsque la mise à jour des permissions d'un groupe ont échouées.
