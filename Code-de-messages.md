@@ -49,3 +49,15 @@ Code lorsque la mise à jour des permissions d'un groupe ont réussies.
   
 * **ERR_CODE_UG_PERMISSIONS_CANT_UPDATE**  
 Code lorsque la mise à jour des permissions d'un groupe ont échouées.
+  
+* **ERR_CODE_TEMPLATE_INVALID_ID**  
+Code lorsque l'ID du template est invalide.
+  
+* **ERR_CODE_TEMPLATE_CANT_DELETE_LAST**  
+Code lorsque le template en suppression est le dernier. Signifie que cela a échoué. 
+  
+* **ERR_CODE_TEMPLATE_DELETE_SUCCESS**  
+Code lorsque la suppression du template a réussi avec succès.
+  
+* **ERR_CODE_TEMPLATE_CANT_DELETE**  
+Code lorsque la suppression a échoué.
