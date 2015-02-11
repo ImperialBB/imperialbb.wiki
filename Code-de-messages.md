@@ -62,3 +62,57 @@ Code lorsque la suppression du template a réussi avec succès.
   
 * **ERR_CODE_TEMPLATE_CANT_DELETE**  
 Code lorsque la suppression a échoué.
+  
+* **ERR_CODE_TEMPLATE_NAME_CANT_EMPTY**  
+Code lorsque le nom du template soumis est vide.
+  
+* **ERR_CODE_TEMPLATE_ADDED_SUCCESS**  
+Code lorsque le template est ajouté avec succès. 
+  
+* **ERR_CODE_TEMPLATE_CANT_ADD**  
+Code lorsque template n'a pas pu être ajouté.
+  
+* **ERR_CODE_TEMPLATE_FOLDER_DOESNT_EXIST**  
+Code lorsque le dossier du template n'existe pas.
+  
+* **ERR_CODE_TEMPLATE_FOLDER_CANT_EMPTY**  
+Code lorsque le dossier du template est vide.
+  
+* **ERR_CODE_TEMPLATE_EDIT_SUCCESS**  
+Code lorsque le template a été édité avec succès. 
+  
+* **ERR_CODE_TEMPLATE_EDIT_FAILED**  
+Code lorsque l'édition du template a échoué.
+  
+* **ERR_CODE_SMILIES_CANT_ADD**  
+Code lorsque le smilies n'a pas pu être ajouté.
+  
+* **ERR_CODE_SMILIES_INVALID_ID**  
+Code lorsque le smiley a un mauvais id. 
+  
+* **ERR_CODE_SMILIES_DELETE_FAILED**  
+Code lorsque le smiley n'a pas pu être supprimé.
+  
+* **ERR_CODE_SMILIES_DELETE_SUCCESS**  
+Code lorsque le smiley a été supprimé avec succès. 
+  
+* **ERR_CODE_SMILIES_ADD_SUCCESS**  
+Code lorsque le smiley a été ajouté avec succès.
+  
+* **ERR_CODE_SMILIES_ADD_FAILED**  
+Code lorsque l'ajoute du smiley a échoué.
+  
+* **ERR_CODE_SMILIES_UPDATE_FAILED**  
+Code lorsque la mise à jour du smiley a échouée.
+  
+* **ERR_CODE_SMILIES_UPDATE_SUCCESS**  
+Code lorsque la mise à jour du smiley a réussie.
+  
+* **ERR_CODE_RANKS_INVALIDID**  
+Code lorsque l'id du rang est invalide. 
+  
+* **ERR_CODE_RANKS_DELETED**  
+Code lorsque le rang a été supprimé. 
+  
+* **ERR_CODE_RANKS_DELETE_FAILED**  
+Code lorsque le rang n'a pas pu être supprimé.
