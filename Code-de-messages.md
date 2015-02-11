@@ -1,5 +1,5 @@
 Voir _./includes/constants.php_
-## Administration
+
 * **ERR_CODE_USERNAME_NOT_SET**  
 Erreur lorsque le nom d'utilisateur envoyé ```$_POST``` est ```null``` ou ```trim($_POST['username']) == ""```. 
   
