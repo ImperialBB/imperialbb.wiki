@@ -19,7 +19,12 @@ $database["dbpcon"] = "n";
 $database["dbuser"] = "imperialbb";
 $database["dbpass"] = "me6yzyba5";
 $database["dbtype"] = "mysql";
-$database["prefix"] = "*";
+$database["prefix"] = "ibb_";
+
+14 février 2015
+La BD est maintenant testé à partir de chez moi, elle est donc en ligne et disponible pour qu'on se connecte tous dessus.
+
+De plus j'ai effectué la mise à jour vers PHP 5.4 sur mon serveur apache, il est donc prêt à accueillir le site.
 
 ```
 
