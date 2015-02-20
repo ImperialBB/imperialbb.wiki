@@ -32,6 +32,12 @@ Ajoute un bloc au template. Si le bloc est déjà assigné, cela **ajoutera** l'
 ### Note
 Le bloc est analysé et les valeurs sont remplacées au moment de l'appel de cette fonction. 
 
+## public string renderBlock(_$str_name_, array _$values_)
+Effectue le rendu du bloc spécifié dans une string. 
+* **$str_name** Nom du bloc
+* **$values** Variables à assigner dans le bloc sous forme de tableau associatif ```$varName => $value```
+* **returns** ```string``` représentant le rendu du bloc.
+
 ## public string render()
 Effectue le rendu du template courant. 
 * **returns** ```string``` représentant le rendu du template.
