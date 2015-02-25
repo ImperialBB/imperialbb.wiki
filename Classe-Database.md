@@ -1,6 +1,7 @@
-# Classes
+# Database
+## Fonctions 
+[public __construct($database, $prefix)](#database__constructdatabase)
 
-## Database
 ### Database::__construct(_$database_)
 **_$database_** : Array de string avec les informations de connexions.  
 Le constructeur initialise une connexion PDO avec les informations nécessaires:  
