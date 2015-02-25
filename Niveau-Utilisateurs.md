@@ -1,17 +1,10 @@
-Il ne sont pas dans la BD et ont été hard-codé dans le code. Voici donc la liste des user_level avec leurs "id"
+Voici les niveaux utilisateurs (```user level```) qui n'est pas la même chose que le rang utilisateur. 
 
-   <select name="user_level">
-    
-    <option value="5" >Administrator</option>
-    
-    <option value="4" >Moderator</option>
-    
-    <option value="3" >Registered</option>
-    
-    <option value="2" >Validating</option>
-    
-    <option value="1" >Guest</option>
-    
-    <option value="0" >Banned</option>
-    
-   </select>
+```
+Administrateur: 5  
+Moderateur: 4  
+Inscrit: 3
+En validation: 2
+Invité: 1
+Banni: 0
+``` 
