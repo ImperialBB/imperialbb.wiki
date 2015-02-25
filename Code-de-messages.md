@@ -6,7 +6,7 @@ Voir _./includes/constants.php_
 [Admin:Ranks](#adminranks)  
 [Admin:Language](#adminlanguage)  
 [Admin:Forums](#adminforums)  
-[Public:Topic](#public:topic)
+[Public:Topic](#public:topic)  
 
 ## Admin:users
 
