@@ -10,6 +10,8 @@ Voir _./includes/constants.php_
 [Public:Profile](#publicprofile)  
 [Public:Login](#publiclogin)  
 [Public:Register](#publicregister)  
+[Public:Posting](#publicposting)  
+[Public:PM](#publicpm)  
 [Public:Misc](#misc)  
 [Portal](#portal)  
 
