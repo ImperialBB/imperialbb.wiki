@@ -1,6 +1,11 @@
-Voir _./includes/constants.php_
+Voir _./includes/constants.php_  
+[Admin:Users](#adminusers)  
+[Admin:Usergroups](#adminusergroups)  
+[Admin:Templates](#admintemplates)  
+[Admin:Smilies](#adminsmilies)  
+[Admin:Ranks](#adminranks)  
 
-## Admin:User
+## Admin:users
 
 * **ERR_CODE_USERNAME_NOT_SET**  
 Erreur lorsque le nom d'utilisateur envoyé ```$_POST``` est ```null``` ou ```trim($_POST['username']) == ""```. 
