@@ -4,6 +4,7 @@ Voir _./includes/constants.php_
 [Admin:Templates](#admintemplates)  
 [Admin:Smilies](#adminsmilies)  
 [Admin:Ranks](#adminranks)  
+[Admin:Langage](#adminlangage)
 
 ## Admin:users
 
@@ -127,3 +128,26 @@ Code lorsque le rang a été supprimé.
   
 * **ERR_CODE_RANKS_DELETE_FAILED**  
 Code lorsque le rang n'a pas pu être supprimé.
+  
+* **ERR_CODE_RANK_CREATED**  
+Code lorsque le rang a été créé avec succès. 
+  
+* **ERR_CODE_RANKS_UPDATED**  
+Code lorsque le rang a été mis à jour.
+  
+## Admin:language
+* **ERR_CODE_ADMIN_LANGUAGE_ADDED**  
+Code lorsque le langage a été ajouté.
+  
+* **ERR_CODE_ADMIN_INVALID_LANGUAGE_ID**  
+Code lorsqu'un langage avec un identifiant invalide a été spécifié.
+  
+* **ERR_CODE_ADMIN_LANGUAGE_EDITED**  
+Code lorsque le langage a été mis à jour avec succès.
+  
+* **ERR_CODE_ADMIN_LANGUAGE_CANNOT_DELETE_LAST**  
+Code lorsque le langage en suppression est le dernier (échec). 
+  
+* **ERR_CODE_ADMIN_LANGUAGE_DELETED**  
+Code lorsque le langage a été supprimé avec succès. 
+  
