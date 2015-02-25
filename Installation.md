@@ -7,15 +7,15 @@ L'installation du site web est relativement simple et rapide.
 ## Initialisation:
 Lors de la première utilisation, vous serez redirigés vers la page d'installation. Vous devrez spécifier les informations concernant la base de données (adresse, nom d'utilisateur, mot de passe et nom de la BD), le nom du forum, la description, le forum path (l'adresse racine du site web apparaissant dans la barre URL du browser), et les informations du compte administrateur (nom d'utilisateur, mot de passe et email).
 
-**Attention:** Dans le champ Forum Path, le système ne détecte pas tout le temps la bonne adresse, il faut s'assurer que l'adresse complète soit présente.
+**Attention:** Dans le champ ```Forum Path```, le système ne détecte pas tout le temps la bonne adresse, il faut s'assurer que l'adresse complète soit présente (e.g. ```http://monserveur.com/monforum``` ou ```http://monforum.monserveur.com/```).
 
-Il est important de noter que le système Email de PHP ne fonctionne pas avec les serveur SMTP qui utilisent SSL (i.e. Hotmail ou Gmail).
+Il est important de noter que le système Email de PHP ne fonctionne pas avec les serveur SMTP qui utilisent SSL (i.e. Hotmail ou Gmail). Vous pouvez désactiver l'envoie d'email et l'utilisation du SMTP dans le panneau d'administration, dans «Configuration». 
 
 ## Création du fichier config.php
 En ce moment, il faut remplir manuellement le fichier includes/config.php. Le contenu du fichier devrait être généré par le module d'initialisation et apparaître dans la page de confirmation. Il suffit de copier le contenu et de le coller dans le fichier includes/config.php.
 
 ## Prochaines étapes
-À ce point, le site web devrait être fonctionnel. Il ne vous reste qu'à configurer les forums et mettre le système en place
+À ce point, le site web devrait être fonctionnel. Il ne vous reste qu'à configurer les forums et configurer votre installation.
 
 ## Recommandations:
-**Utiliser HTTPS:** Lorsque l'encryption n'est pas activée, les mots de passe voyagent sur le réseau en clair. C'est une faille de sécurité que l'on est en train de réparer en ce moment, mais pour l'instant le seul moyen de se protéger est d'utiliser HTTPS.
+**Utiliser HTTPS:** Lorsque l'encryption n'est pas activée, les mots de passe voyagent sur le réseau en clair. Il est donc fortement conseillé d'utiliser une encryption appropriée HTTPS (SSL / TLS), minimalemnet pour les page de connexion et d'inscription.
