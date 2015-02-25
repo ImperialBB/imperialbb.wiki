@@ -5,7 +5,7 @@ Voir _./includes/constants.php_
 [Admin:Smilies](#adminsmilies)  
 [Admin:Ranks](#adminranks)  
 [Admin:Language](#adminlanguage)  
-[Admin:Forums](#adminforums)
+[Admin:Forums](#adminforums)  
 [Public:Topic](#public:topic)
 
 ## Admin:users
