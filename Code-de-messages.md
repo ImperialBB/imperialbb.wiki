@@ -1,5 +1,7 @@
 Voir _./includes/constants.php_
 
+## Admin:User
+
 * **ERR_CODE_USERNAME_NOT_SET**  
 Erreur lorsque le nom d'utilisateur envoyé ```$_POST``` est ```null``` ou ```trim($_POST['username']) == ""```. 
   
@@ -21,6 +23,7 @@ Code lorsque la suppression d'un utilisateur a été réussie.
 * **ERR_CODE_USER_PASS_MISMATCH**  
 Code lorsque les deux champs du nouveau mot de passe ne concordent pas. 
   
+## Admin:usergroups
 * **ERR_CODE_USERGROUP_NOT_FOUND**  
 Code lorsque le usergroup envoyé n'est pas trouvé.
   
@@ -51,6 +54,7 @@ Code lorsque la mise à jour des permissions d'un groupe ont réussies.
 * **ERR_CODE_UG_PERMISSIONS_CANT_UPDATE**  
 Code lorsque la mise à jour des permissions d'un groupe ont échouées.
   
+## Admin:templates
 * **ERR_CODE_TEMPLATE_INVALID_ID**  
 Code lorsque l'ID du template est invalide.
   
@@ -84,6 +88,7 @@ Code lorsque le template a été édité avec succès.
 * **ERR_CODE_TEMPLATE_EDIT_FAILED**  
 Code lorsque l'édition du template a échoué.
   
+## Admin:smilies
 * **ERR_CODE_SMILIES_CANT_ADD**  
 Code lorsque le smilies n'a pas pu être ajouté.
   
@@ -108,6 +113,7 @@ Code lorsque la mise à jour du smiley a échouée.
 * **ERR_CODE_SMILIES_UPDATE_SUCCESS**  
 Code lorsque la mise à jour du smiley a réussie.
   
+## Admin:ranks
 * **ERR_CODE_RANKS_INVALIDID**  
 Code lorsque l'id du rang est invalide. 
   
