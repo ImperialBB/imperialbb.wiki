@@ -6,7 +6,7 @@
 
 ### Tutoriaux/Ressources
 * :white_check_mark: [Installation](https://github.com/CegepSTH/imperialbb/wiki/Installation)
-* :large_blue_circle: [Codes d'erreurs](https://github.com/CegepSTH/imperialbb/wiki/Code-de-messages)
+* :white_check_mark: [Codes d'erreurs](https://github.com/CegepSTH/imperialbb/wiki/Code-de-messages)
 * :white_check_mark: [Utilisation des modèles html (Template)](https://github.com/CegepSTH/imperialbb/wiki/Utilisation-des-mod%C3%A8les-HTML)
 * :white_check_mark: [Créer une requête SQL correctement](https://github.com/CegepSTH/imperialbb/wiki/Créer-une-requête-SQL-correctement)
 * :white_check_mark: [Fichier de configuration](https://github.com/CegepSTH/imperialbb/wiki/includes-config.php---Config-par-défaut)  
