@@ -1,6 +1,6 @@
 # Database
 ## Fonctions 
-[public __construct($database, $prefix)](#database__constructdatabase)
+[**public** __construct($database, $prefix)](#database__constructdatabase)
 
 ### Database::__construct(_$database_)
 **_$database_** : Array de string avec les informations de connexions.  
