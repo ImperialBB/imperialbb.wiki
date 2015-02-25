@@ -7,7 +7,8 @@ Voir _./includes/constants.php_
 [Admin:Language](#adminlanguage)  
 [Admin:Forums](#adminforums)  
 [Public:Topic](#publictopic)  
-[Public:Profile](#pulicprofile)  
+[Public:Profile](#publicprofile)  
+[Public:Login](#publiclogin)  
 
 ## Admin:users
 
@@ -258,4 +259,96 @@ Code lorsque l'utilisateur doit regarder ses mails.
   
 * **ERR_CODE_INVALID_PERMISSION_READ**  
 Code lorsque l'utilisateur n'a pas les permissions de lecture.
+  
+## Public:login
+* **ERR_CODE_LOGIN_ACTIVATION_ERROR**  
+Code lorsque l'activation de l'utilisateur a échoué. 
+  
+* **ERR_CODE_LOGIN_ALREADY_ACTIVATED**  
+Code lorsque le compte a déjà été activé. 
+  
+* **ERR_CODE_LOGIN_RESET_PASSWORD_ERROR**  
+Code lorsque la réinitialisation du mot de passe a rencontré un problème.
+  
+* **ERR_CODE_LOGIN_RESET_PASSWORD_SUCCESS**  
+Code lorsque la réinitialisation du mot de passe a été effectuée aavec succès.
+  
+* **ERR_CODE_LOGIN_RESET_PASSWORD_INVALID_ID**  
+Code lorsque l'identifiant de la réinialisation du mot de passe est invalide.
+  
+* **ERR_CODE_LOGIN_SUCCESS**  
+Code lorsque la connexion est effectuée.
+  
+* **ERR_CODE_LOGIN_INVALID_ID**  
+Code lorsque la connexion a échouée.
+  
+* **ERR_CODE_LOGIN_ALREADY_LOGGED_IN**  
+Code lorsque l'utilisateur est déjà connecté. 
+  
+## Public:register
+* **ERR_CODE_ACCOUNT_ALREADY_ACTIVATED**  
+Code lorsque le compte est déjà activé.
+  
+* **ERR_CODE_INVALID_ACTIVATION_KEY**  
+Code lorsque la clef d'activation est invalide.
+  
+* **ERR_CODE_ACTIVATION_SUCCESS**  
+Code lorsque l'activation a été réussie.
+  
+* **ERR_CODE_ACTIVATE_ACCOUNT**  
+Code lorsque le compte nécessite l'activation.
+  
+## Public:posting
+* **ERR_CODE_MESSAGE_POSTED_SUCCESS**  
+Code lorsque le message a été posté avec succès. 
+  
+* **ERR_CODE_TOPIC_IS_CLOSED**  
+Code lorsque le sujet est verrouillé et ne peut recevoir de nouveaux messages.
+  
+* **ERR_CODE_USER_CANT_EDIT_POST**  
+Code lorsque l'utilisateur ne peut éditer le message.
+  
+* **ERR_CODE_POST_EDITED_SUCCESS**  
+Code lorsque le message a été édité avec succès. 
+  
+* **ERR_CODE_TOPIC_CANT_SELECT_LAST_MSG**  
+Code lorsque le message sélectionné est le dernier (échec).
+  
+## Public:pm
+* **ERR_CODE_PM_SENT**  
+Code lorsque le message privé est envoyé avec succès.
+  
+* **ERR_CODE_EMAIL_SENT**  
+Code lorsque le email a été envoyé avec succès.
+  
+* **ERR_CODE_INVALID_ACTION**  
+Code lorsque l'action est invalide. 
+  
+* **ERR_CODE_INVALID_PM_ID**  
+Code lorsque l'identifiant du message privé est invalide.  
+  
+* **ERR_CODE_PM_DELETED**  
+Code lorsque le message privé est supprimé avec succès. 
+  
+* **ERR_CODE_PM_EDITED**  
+Code lorsque le message privé a été édité avec succès.
+
+## Misc  
+* **ERR_CODE_UNABLE_FIND_USER_INFORMATIONS**  
+Code lorsque les informations utilisateur n'ont pas pu être trouvées.
+  
+* **ERR_CODE_THE_BIG_BASTARD_SAYS_YOURE_BANNED_GET_OUT_PLEASE**  
+Code lorsque l'utilisateur est banni.
+  
+* **ERR_CODE_BOARD_OFFLINE**  
+Code lorsque le forum est hors-ligne.
+  
+* **ERR_CODE_UNABLE_SEND_MAIL**  
+Code lorsque l'envoi d'un email a échoué.
+  
+* **ERR_CODE_ACCOUNT_CLOSED**  
+Code lorsque le compte est fermé.
+  
+* **ERR_CODE_ACCOUNT_CREATED**  
+Code lorsque le compte est créé.
   
