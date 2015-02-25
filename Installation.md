@@ -2,7 +2,7 @@ L'installation du site web est relativement simple et rapide.
 ## Pré-requis
 **Serveur Linux avec Appache:** Une installation sur Windows pourrait provoquer certains bugs (notamment une impossibilité de créer un nouveau compte.
 
-**Serveur de base de données MySQL avec une BD vide:** Il faudra spécifier l'adresse de la BD, le nom de la BD, le nom d'utilisateur et le mot de passe à utiliser lors de l'initialisation du site web. Il est recommandé de créer un utilisateur ayant des droits SELECT, INSERT, UPDATE et DELETE sur la base de données d'ImperialBB. Il n'est pas nécessaire de remplir la BD, ImperialBB s'en chargera lors de l'initialisation du site web.
+**Serveur de base de données MySQL avec une BD vide:** Il faudra spécifier l'adresse de la BD, le nom de la BD, le nom d'utilisateur et le mot de passe à utiliser lors de l'initialisation du site web. Il est recommandé de créer un utilisateur ayant des droits ```CREATE TABLE, SELECT, INSERT, UPDATE et DELETE``` sur la base de données d'ImperialBB. Il n'est pas nécessaire de remplir la BD, ImperialBB s'en chargera lors de l'initialisation du site web.
 
 ## Initialisation:
 Lors de la première utilisation, vous serez redirigés vers la page d'installation. Vous devrez spécifier les informations concernant la base de données (adresse, nom d'utilisateur, mot de passe et nom de la BD), le nom du forum, la description, le forum path (l'adresse racine du site web apparaissant dans la barre URL du browser), et les informations du compte administrateur (nom d'utilisateur, mot de passe et email).
