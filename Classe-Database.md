@@ -6,10 +6,10 @@
 [**public** _array?_ fetch()](#array-databasefetch)  
 [**public** _Object_ fetchObject()](#array-databasefetchobject)  
 [**public** _array?_ fetchAll()](#array-databasefetchall)  
-[**public** _void_ freeData()](#array-databasefreedata)  
-[**public** _int_ rowCount()](#array-databaserowcount)  
-[**public** _int_ lastInsertId()](#array-databaselastinsertid)  
-[**public** _string_ getError()](#array-databasegeterror)  
+[**public** _void_ freeData()](#databasefreedata)  
+[**public** _int_ rowCount()](#int-databaserowcount)  
+[**public** _int_ lastInsertId()](#int-databaselastinsertid)  
+[**public** _string_ getError()](#string-databasegeterror)  
 
 ### Database::__construct(_$database_)
 **_$database_** : Array de string avec les informations de connexions.  
