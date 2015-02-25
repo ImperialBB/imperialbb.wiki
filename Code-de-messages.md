@@ -4,7 +4,8 @@ Voir _./includes/constants.php_
 [Admin:Templates](#admintemplates)  
 [Admin:Smilies](#adminsmilies)  
 [Admin:Ranks](#adminranks)  
-[Admin:Langage](#adminlangage)
+[Admin:Language](#adminlanguage)  
+[Admin:Forums](#adminforums)
 
 ## Admin:users
 
@@ -150,4 +151,32 @@ Code lorsque le langage en suppression est le dernier (échec).
   
 * **ERR_CODE_ADMIN_LANGUAGE_DELETED**  
 Code lorsque le langage a été supprimé avec succès. 
+  
+## Admin:forums
+* **ERR_CODE_FORUM_CREATED**  
+Code lorsque le forum a été créé.
+  
+* **ERR_CODE_CATEGORY_NO_NAME_SET**  
+Code lorsque le nom de la catégorie est vide. 
+  
+* **ERR_CODE_CATEGORY_CREATED**  
+Code lorsque la catégorie a été créée avec succès. 
+  
+* **ERR_CODE_CATEGORY_UPDATED**  
+Code lorsque la catégorie a été mis à jour avec succès.
+  
+* **ERR_CODE_CATEGORY_INVALID_ID**  
+Code lorsque l'identifiant de catégorie est invalide.
+  
+* **ERR_CODE_FORUM_NO_NAME_SET**  
+Code lorsque le nom du forum est vide. 
+  
+* **ERR_CODE_FORUM_UPDATED**  
+Code lorsque le forum a été mis à jour avec succès. 
+  
+* **ERR_CODE_FORUM_DELETED**  
+Code lorsque le forum a été supprimé avec succès. 
+  
+* **ERR_CODE_CATEGORY_DELETED**  
+Code lorsque la catégorie a été supprimée avec succès.
   
