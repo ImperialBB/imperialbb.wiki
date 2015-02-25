@@ -7,6 +7,7 @@ Voir _./includes/constants.php_
 [Admin:Language](#adminlanguage)  
 [Admin:Forums](#adminforums)  
 [Public:Topic](#publictopic)  
+[Public:Profile](#pulicprofile)  
 
 ## Admin:users
 
@@ -235,4 +236,26 @@ Code lorsque le type de sujet est invalide.
   
 * **ERR_CODE_TOPIC_TYPE_CHANGE_SUCCESS**  
 Code lorsque le type de sujet a été changé avec succès.
+  
+## Public:profile
+* **ERR_CODE_PROFILE_CANT_CHANGE_AVATAR**  
+Code lorsque l'utilisateur ne peut changer l'avatar. 
+ 
+* **ERR_CODE_PROFILE_UPDATE_SUCCESS**  
+Code lorsque le profil la été mis à jour avec succès. 
+  
+* **ERR_CODE_INVALID_USER_ID**  
+Code lorsque l'identifiant utilisateur est invalide. 
+  
+* **ERR_CODE_ACCOUNT_DELETED_SUCCESS**  
+Code lorsque le compte a été supprimé avec succès. 
+  
+* **ERR_CODE_INVALID_TOKEN_ID**  
+Code lorsque la token spécifiée est invalide. 
+  
+* **ERR_CODE_DELETION_CHECK_MAIL**  
+Code lorsque l'utilisateur doit regarder ses mails. 
+  
+* **ERR_CODE_INVALID_PERMISSION_READ**  
+Code lorsque l'utilisateur n'a pas les permissions de lecture.
   
