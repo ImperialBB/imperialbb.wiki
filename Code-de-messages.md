@@ -6,6 +6,7 @@ Voir _./includes/constants.php_
 [Admin:Ranks](#adminranks)  
 [Admin:Language](#adminlanguage)  
 [Admin:Forums](#adminforums)
+[Public:Topic](#public:topic)
 
 ## Admin:users
 
@@ -179,4 +180,59 @@ Code lorsque le forum a été supprimé avec succès.
   
 * **ERR_CODE_CATEGORY_DELETED**  
 Code lorsque la catégorie a été supprimée avec succès.
+  
+## Public:topic
+* **ERR_CODE_NO_TOPIC_ID_SPECIFIED**  
+Code lorsque l'identifiant du sujet n'a pas été spécifié.
+  
+* **ERR_CODE_VOTE_ALREADY_CASTED**  
+Code lorsque l'utilisateur a déjà voté. 
+  
+* **ERR_CODE_INVALID_VOTE_ID**  
+Code lorsque l'identifiant du vote est invalide.
+  
+* **ERR_CODE_VOTE_CASTED_SUCCESS**  
+Code lorsque le vote a été effectué avec succès. 
+  
+* **ERR_CODE_NEED_READ_PERMISSIONS**  
+Code lorsque l'utilisateur n'a pas la permission de lire le sujet. 
+  
+* **ERR_CODE_INVALID_TOPIC_ID**  
+Code lorsque l'identifiant du sujet est invalide.
+  
+* **ERR_CODE_INVALID_PERMISSION_MOD**  
+Code lorsque l'utilisateur n'a pas les permissions de modérateur.
+  
+* **ERR_CODE_TOPIC_DELETE_SUCCESS**  
+Code lorsque le sujet a été supprimé avec succès.
+  
+* **ERR_CODE_INVALID_POST_ID**  
+Code lorsque l'identifiant du message est invalide.
+  
+* **ERR_CODE_TOPIC_CANT_DELETE_LAST_MSG**  
+Code lorsque le message est le dernier du sujet (échec de suppression). 
+  
+* **ERR_CODE_LAST_POST_IN_FORUM**  
+Code lorsque le message est le dernier dans le forum (échec de suppression).
+  
+* **ERR_CODE_POST_DELETE_SUCCESS**  
+Code lorsque le message a été supprimé avec succès. 
+  
+* **ERR_CODE_INVALID_FORUM_ID**  
+Code lorsque l'identifiant du forum est invalide.
+  
+* **ERR_CODE_TOPIC_MOVE_SUCCESS**  
+Code lorsque le sujet a été déplacé avec succès.
+  
+* **ERR_CODE_TOPIC_LOCK_SUCCESS**  
+Code lorsque le sujet a été verrouillé avec succès. 
+  
+* **ERR_CODE_TOPIC_UNLOCK_SUCCESS**  
+Code lorsque le sujet a été déverrouiller avec succès. 
+  
+* **ERR_CODE_TOPIC_INVALID_TYPE**  
+Code lorsque le type de sujet est invalide. 
+  
+* **ERR_CODE_TOPIC_TYPE_CHANGE_SUCCESS**  
+Code lorsque le type de sujet a été changé avec succès.
   
