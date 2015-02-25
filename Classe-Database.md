@@ -1,6 +1,15 @@
 # Database
 ## Fonctions 
-[**public** __construct($database, $prefix)](#database__constructdatabase)
+[**public** __construct($database, $prefix)](#database__constructdatabase)  
+[**public** __destruct()](#database__destruct)  
+[**public** _PDOStatement_ query($query, $values = null)](#pdostatement-databasequeryquery-values--null)  
+[**public** _array?_ fetch()](#array-databasefetch)  
+[**public** _Object_ fetchObject()](#array-databasefetchobject)  
+[**public** _array?_ fetchAll()](#array-databasefetchall)  
+[**public** _void_ freeData()](#array-databasefreedata)  
+[**public** _int_ rowCount()](#array-databaserowcount)  
+[**public** _int_ lastInsertId()](#array-databaselastinsertid)  
+[**public** _string_ getError()](#array-databasegeterror)  
 
 ### Database::__construct(_$database_)
 **_$database_** : Array de string avec les informations de connexions.  
