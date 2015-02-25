@@ -9,6 +9,9 @@ Voir _./includes/constants.php_
 [Public:Topic](#publictopic)  
 [Public:Profile](#publicprofile)  
 [Public:Login](#publiclogin)  
+[Public:Register](#publicregister)  
+[Public:Misc](#misc)  
+[Portal](#portal)  
 
 ## Admin:users
 
@@ -139,6 +142,12 @@ Code lorsque le rang a été créé avec succès.
 * **ERR_CODE_RANKS_UPDATED**  
 Code lorsque le rang a été mis à jour.
   
+* **ERR_CODE_RANK_CREATE_FAIL**  
+Code lorsque la création du rang a échouée.
+  
+* **ERR_CODE_RANKS_UPDATE_FAILED**  
+Code lorsque la mise à jour du rang a échouée.
+  
 ## Admin:language
 * **ERR_CODE_ADMIN_LANGUAGE_ADDED**  
 Code lorsque le langage a été ajouté.
@@ -264,6 +273,9 @@ Code lorsque l'utilisateur n'a pas les permissions de lecture.
 * **ERR_CODE_LOGIN_ACTIVATION_ERROR**  
 Code lorsque l'activation de l'utilisateur a échoué. 
   
+* **ERR_CODE_LOGIN_ACTIVATION_SUCCESS**  
+Code lorsque l'activation est réussie.
+  
 * **ERR_CODE_LOGIN_ALREADY_ACTIVATED**  
 Code lorsque le compte a déjà été activé. 
   
@@ -285,6 +297,9 @@ Code lorsque la connexion a échouée.
 * **ERR_CODE_LOGIN_ALREADY_LOGGED_IN**  
 Code lorsque l'utilisateur est déjà connecté. 
   
+* **ERR_CODE_LOGGED_OUT**  
+Code lorsque l'utilisateurs'est déconnecté avec succès. 
+  
 ## Public:register
 * **ERR_CODE_ACCOUNT_ALREADY_ACTIVATED**  
 Code lorsque le compte est déjà activé.
@@ -297,6 +312,9 @@ Code lorsque l'activation a été réussie.
   
 * **ERR_CODE_ACTIVATE_ACCOUNT**  
 Code lorsque le compte nécessite l'activation.
+  
+* **ERR_CODE_ACCOUNT_CREATED**  
+Code lorsque le compte est créé.
   
 ## Public:posting
 * **ERR_CODE_MESSAGE_POSTED_SUCCESS**  
@@ -349,6 +367,43 @@ Code lorsque l'envoi d'un email a échoué.
 * **ERR_CODE_ACCOUNT_CLOSED**  
 Code lorsque le compte est fermé.
   
-* **ERR_CODE_ACCOUNT_CREATED**  
-Code lorsque le compte est créé.
+* **ERR_CODE_INVALID_REQUEST**  
+Code lorsque la requête est invalide. Appelé par la classe [CSRF](https://github.com/CegepSTH/imperialbb/wiki/Classe-CSRF).
+  
+* **ERR_CODE_ACC_DELETE_NO_REASON_PROVIDED**  
+Code lorsqu'aucune raison de suppression n'a pas été fournie.
+  
+* **ERR_CODE_DELETION_PM_SENT**  
+Code lorsque la suppression du message privé a réussie.
+  
+* **ERR_CODE_COULDNT_DELETE_ACCOUNT**  
+Code lorsque le compte n'a pas pu être supprimé.
+
+## Portal
+* **ERR_CODE_NEWS_NOT_FOUND**  
+Code lorsque la nouvelle na pas été trouvée.
+  
+* **ERR_CODE_NEWS_ALL_FIELDS_REQUIRED**  
+Code lorsque les champs d'une nouvelle ne sont pas remplie (admin). 
+  
+* **ERR_CODE_NEWS_INSERT_SUCCESS**  
+Code lorsque la création de la nouvelle a réussie.
+  
+* **ERR_CODE_NEWS_INSERT_FAILED**  
+Code lorsque la création de la nouvelle a échouée.
+  
+* **ERR_CODE_NEWS_UPDATE_FAILED**  
+Code lorsque la mise à jour de la nouvelle a échouée.
+  
+* **ERR_CODE_NEWS_UPDATE_SUCCESS**  
+Code lorsque la nouvelle a été mise à jour avec succès.
+  
+* **ERR_CODE_INVALID_NEWS_ID**  
+Code lorsque l'identifiant de la nouvelle est invalide.
+  
+* **ERR_CODE_NEWS_DELETE_FAILED**  
+Code lorsque la suppression de la nouvelle a échouée.
+  
+* **ERR_CODE_NEWS_DELETE_SUCCESS**  
+Code lorsque la suppression de la nouvelle a réussie.
   
