@@ -13,16 +13,6 @@ Fichier _/includes/config.php_
 
 ###Veuillez remplacer les valeurs nécessaires (username, password, dbname etc)
 ```
-27 janvier 2015
-Voici les informations pour la BD sur le serveur : 
-$database["dbname"] = "1legality_ibb";
-$database["dbhost"] = "69.70.107.138";
-$database["dbpcon"] = "n";
-$database["dbuser"] = "imperialbb";
-$database["dbpass"] = "me6yzyba5";
-$database["dbtype"] = "mysql";
-$database["prefix"] = "ibb_";
-
 14 février 2015
 La BD est maintenant testé à partir de chez moi, elle est donc en ligne 
 et disponible pour qu'on se connecte tous dessus.
