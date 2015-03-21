@@ -1,8 +1,8 @@
 # Documentation 
-:white_check_mark: Updated doc
-:large_blue_circle: Doc needs an update
-:large_orange_diamond: Deprecated  
-:red_circle: No doc! 
+:white_check_mark: Updated doc  
+:large_blue_circle: Doc needs an update  
+:large_orange_diamond: Deprecated    
+:red_circle: No doc!   
 
 ### Tutoriaux/Ressources
 * :white_check_mark: [Installation](https://github.com/CegepSTH/imperialbb/wiki/Installation)
