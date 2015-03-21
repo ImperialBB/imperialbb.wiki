@@ -1,22 +1,22 @@
 # Documentation 
-:white_check_mark: Documentation excellente  
-:large_blue_circle: Documentation existante, besoin de mise-à-jour  
-:large_orange_diamond: Déprécié.  
-:red_circle: Aucune documentation  
+:white_check_mark: Updated doc
+:large_blue_circle: Doc needs an update
+:large_orange_diamond: Deprecated  
+:red_circle: No doc! 
 
 ### Tutoriaux/Ressources
 * :white_check_mark: [Installation](https://github.com/CegepSTH/imperialbb/wiki/Installation)
-* :white_check_mark: [Codes d'erreurs](https://github.com/CegepSTH/imperialbb/wiki/Code-de-messages)
-* :white_check_mark: [Utilisation des modèles html (Template)](https://github.com/CegepSTH/imperialbb/wiki/Utilisation-des-mod%C3%A8les-HTML)
-* :white_check_mark: [Créer une requête SQL correctement](https://github.com/CegepSTH/imperialbb/wiki/Créer-une-requête-SQL-correctement)
-* :white_check_mark: [Fichier de configuration](https://github.com/CegepSTH/imperialbb/wiki/includes-config.php---Config-par-défaut)  
+* :white_check_mark: [Error codes](https://github.com/CegepSTH/imperialbb/wiki/Code-de-messages)
+* :white_check_mark: [Using Template models (HTML)](https://github.com/CegepSTH/imperialbb/wiki/Utilisation-des-mod%C3%A8les-HTML)
+* :white_check_mark: [Create a proper SQL command](https://github.com/CegepSTH/imperialbb/wiki/Créer-une-requête-SQL-correctement)
+* :white_check_mark: [Config File](https://github.com/CegepSTH/imperialbb/wiki/includes-config.php---Config-par-défaut)  
 
-### Modèles
-Disponibles dans _./models/_
+### Models
+Available in _./models/_
 * :white_check_mark: [**class** User](https://github.com/CegepSTH/imperialbb/wiki/Modèle-User) 
 
-### Classes utilitaires
-Disponibles dans _./classes/_
+### Classes
+Available in _./classes/_
 * :white_check_mark: [**class** Database](https://github.com/CegepSTH/imperialbb/wiki/Classe-Database) 
 * :white_check_mark: [**class** Template](https://github.com/CegepSTH/imperialbb/wiki/Classe-Template)
 * :white_check_mark: [**class** Block](https://github.com/CegepSTH/imperialbb/wiki/Classe-Block)
@@ -25,7 +25,7 @@ Disponibles dans _./classes/_
 * :large_blue_circle: [**Groupement** password](https://github.com/CegepSTH/imperialbb/wiki/Groupement-password) 
 
 ### APIs 
-Disponibles dans _./apis/_ .  
-Notez qu'aucune API n'est implémentée pour le moment.  
-À tout moment ces fichiers pourraient être relocalisés, supprimés ou dépréciés.  
+Available in _./apis/_ .  
+Please note no APIs is available _yet_. 
+Any time these files can be removed, moved or modified. 
 * :large_blue_circle: [**class** ImperialService](https://github.com/CegepSTH/imperialbb/wiki/Classe-ImperialService) 
